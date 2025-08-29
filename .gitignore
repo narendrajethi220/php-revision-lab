@@ -1,0 +1,17 @@
+# Composer dependencies
+/vendor/
+composer.lock
+
+# Environment files (secrets, DB credentials)
+.env
+
+# Logs
+*.log
+
+# Database data (if you mount a local volume for DB)
+db_data/
+
+# Editor/OS specific
+.DS_Store
+.idea/
+.vscode/
